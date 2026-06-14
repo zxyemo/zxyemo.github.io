@@ -1,0 +1,28 @@
+{
+  "name": "Xinyu Zhou (周鑫渝)",
+  "author": "Xinyu Zhou",
+  "description": "Xinyu Zhou (周鑫渝), Ph.D. student at Peking University.",
+  "photo": {
+    "src": "assets/profile.jpg",
+    "alt": "Portrait of Xinyu Zhou"
+  },
+  "introduction": [
+    "I am a Ph.D. student in the School of Intelligence Science and Technology at Peking University, where I am co-advised by <a href=\"https://camera.pku.edu.cn/team\">Prof. Boxin Shi</a> and <a href=\"https://sai.pku.edu.cn/info/1362/2251.htm\">Prof. Chao Xu</a> at the <a href=\"https://camera.pku.edu.cn/\">Camera Intelligence Lab</a>. My research interests lie in computational photography, with a primary focus on neuromorphic cameras.",
+    "I received my B.S. in Computer Science from the School of Electronics Engineering and Computer Science (EECS) at Peking University in 2022."
+  ],
+  "links": [
+    {
+      "label": "Email",
+      "url": "mailto:zhouxiny@pku.edu.cn"
+    },
+    {
+      "label": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=AuuXzcIAAAAJ&hl"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/zxyemo"
+    }
+  ],
+  "footer": "Design and source code from <a href=\"https://jonbarron.info/\">Jon Barron's website</a>."
+}

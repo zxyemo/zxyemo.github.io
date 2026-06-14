@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="{{AUTHOR}}">
+  <meta name="description" content="{{DESCRIPTION}}">
+  <title>{{NAME}}</title>
+  <link rel="stylesheet" href="style.css?v=20260614c">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css?family=Lato:400,700,400italic,700italic" rel="stylesheet">
+</head>
+<body>
+  <main class="page">
+    <nav class="site-nav" aria-label="Primary">
+      <a class="{{NAV_HOME_CLASS}}" href="index.html">Home</a>
+      <a class="{{NAV_PUBLICATIONS_CLASS}}" href="publications.html">Publications</a>
+    </nav>
+
+{{PROFILE_SECTION}}
+
+    <section class="section" aria-labelledby="publications-heading">
+      <h2 id="publications-heading">{{PUBLICATIONS_HEADING}}</h2>
+
+{{PUBLICATIONS}}
+{{PUBLICATION_ACTIONS}}
+      <p class="note"><sup>*</sup> Equal contribution.</p>
+    </section>
+
+    <footer class="footer">
+      <p>{{FOOTER}}</p>
+    </footer>
+  </main>
+</body>
+</html>

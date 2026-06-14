@@ -1,0 +1,111 @@
+[
+  {
+    "title": "Event-based visual vibrometry",
+    "authorsHtml": "<strong>Xinyu Zhou</strong>, Peiqi Duan, Yeliduosi Xiaokaiti, Chao Xu, and Boxin Shi",
+    "venue": "IEEE/CVF International Conference on Computer Vision (ICCV)",
+    "year": 2025,
+    "note": "Oral, 2.4%",
+    "featured": true,
+    "image": "images/vibrometry.png",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/ICCV2025/html/Zhou_Event-based_Visual_Vibrometry_ICCV_2025_paper.html"
+    }
+  },
+  {
+    "title": "EvDiG: Event-guided Direct and Global Components Separation",
+    "authorsHtml": "<strong>Xinyu Zhou</strong>, Peiqi Duan, Boyu Li, Chu Zhou, Chao Xu, and Boxin Shi",
+    "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+    "year": 2024,
+    "note": "Oral, 3.3%",
+    "featured": true,
+    "image": "images/evdig.png",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/CVPR2024/papers/Zhou_EvDiG_Event-guided_Direct_and_Global_Components_Separation_CVPR_2024_paper.pdf",
+      "video": "https://www.youtube.com/watch?v=y0bMZnUJt14"
+    }
+  },
+  {
+    "title": "Complementing Event Streams and RGB Frames for Hand Mesh Reconstruction",
+    "authorsHtml": "Jianping Jiang<sup>*</sup>, <strong>Xinyu Zhou</strong><sup>*</sup>, Bingxuan Wang, Xiaoming Deng, Chao Xu, and Boxin Shi",
+    "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+    "year": 2024,
+    "featured": true,
+    "image": "images/evrgbhand.png",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/CVPR2024/papers/Jiang_Complementing_Event_Streams_and_RGB_Frames_for_Hand_Mesh_Reconstruction_CVPR_2024_paper.pdf",
+      "code": "https://github.com/AlanJiang98/EvRGBHand"
+    }
+  },
+  {
+    "title": "EvUnroll: Neuromorphic events based rolling shutter image correction",
+    "authorsHtml": "<strong>Xinyu Zhou</strong><sup>*</sup>, Peiqi Duan<sup>*</sup>, Yi Ma, and Boxin Shi",
+    "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+    "year": 2022,
+    "featured": true,
+    "image": "images/evunroll.png",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/CVPR2022/papers/Zhou_EvUnroll_Neuromorphic_Events_Based_Rolling_Shutter_Image_Correction_CVPR_2022_paper.pdf",
+      "code": "https://github.com/zxyemo/EvUnroll"
+    }
+  },
+  {
+    "title": "AE2VID: Event-based video reconstruction via aperture modulation",
+    "authorsHtml": "Chenxu Bai, Boyu Li, Peiqi Duan, <strong>Xinyu Zhou</strong>, Hanyue Lou, and Boxin Shi",
+    "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+    "year": 2026,
+    "featured": false,
+    "image": "images/ae2vid.png",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/CVPR2026/papers/Bai_AE2VID_Event-based_Video_Reconstruction_via_Aperture_Modulation_CVPR_2026_paper.pdf",
+      "code": "https://github.com/a1henu/AE2VID"
+    }
+  },
+  {
+    "title": "Dense metric depth estimation via event-based differential focus volume prompting",
+    "authorsHtml": "Boyu Li, Peiqi Duan, Zhaojun Huang, <strong>Xinyu Zhou</strong>, Yifei Xia, and Boxin Shi",
+    "venue": "Annual Conference on Neural Information Processing Systems (NeurIPS)",
+    "year": 2025,
+    "featured": false,
+    "image": "images/evfocusdepth.png",
+    "links": {
+      "paper": "https://papers.neurips.cc/paper_files/paper/2025/file/0d9057d84a9fc37523bf826232ea6820-Paper-Conference.pdf",
+      "code": "https://github.com/liboyu02/EDFV/"
+    }
+  },
+  {
+    "title": "EventAid: Benchmarking event-aided image/video enhancement algorithms with real-captured hybrid dataset",
+    "authorsHtml": "Peiqi Duan, Boyu Li, Yixin Yang, Hanyue Lou, Minggui Teng, <strong>Xinyu Zhou</strong>, Yi Ma, and Boxin Shi",
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)",
+    "year": 2025,
+    "featured": false,
+    "image": "images/eventaid.png",
+    "links": {
+      "paper": "https://ieeexplore.ieee.org/document/10994378",
+      "website": "https://sites.google.com/view/eventaid-benchmark/home"
+    }
+  },
+  {
+    "title": "NeuroZoom: Denoising and Super Resolving Neuromorphic Events and Spikes",
+    "authorsHtml": "Peiqi Duan, Yi Ma, <strong>Xinyu Zhou</strong>, Xinyu Shi, Zihao W. Wang, Tiejun Huang, and Boxin Shi",
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)",
+    "year": 2023,
+    "featured": false,
+    "image": "images/neurozoom.png",
+    "links": {
+      "paper": "https://ieeexplore.ieee.org/document/10217052/"
+    }
+  },
+  {
+    "title": "EventZoom: Learning to denoise and super resolve neuromorphic events",
+    "authorsHtml": "Peiqi Duan, Zihao W. Wang, <strong>Xinyu Zhou</strong>, Yi Ma, and Boxin Shi",
+    "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+    "year": 2021,
+    "note": "Oral, 4.19%",
+    "featured": false,
+    "image": "images/eventzoom.png",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/CVPR2021/papers/Duan_EventZoom_Learning_To_Denoise_and_Super_Resolve_Neuromorphic_Events_CVPR_2021_paper.pdf",
+      "website": "https://sites.google.com/view/EventZoom"
+    }
+  }
+]
