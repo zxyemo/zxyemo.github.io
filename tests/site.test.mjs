@@ -36,8 +36,8 @@ const visibleText = html.replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim();
 assert.equal(profile.name, "Xinyu Zhou (周鑫渝)", "profile data should keep English and Chinese name");
 assert.equal(profile.links.length, 3, "profile links should include email, scholar, and GitHub");
 assert.ok(profile.introduction.some((paragraph) => paragraph.includes("Camera Intelligence Lab")), "profile data should include Camera Intelligence Lab intro");
-assert.equal(publications.length, 9, "publication data should contain exactly 9 publications");
-assert.equal(publications.filter((publication) => publication.featured).length, 4, "four first/co-first-author publications should be featured");
+assert.equal(publications.length, 10, "publication data should contain exactly 10 publications");
+assert.equal(publications.filter((publication) => publication.featured).length, 5, "five first/co-first-author publications should be featured");
 assert.equal(publications.filter((publication) => !publication.featured).length, 5, "five non-first-author publications should move to the all-publications page");
 assert.ok(template.includes("{{NAV_HOME_CLASS}}"), "template should support page-aware Home navigation");
 assert.ok(template.includes("{{NAV_PUBLICATIONS_CLASS}}"), "template should support page-aware Publications navigation");
@@ -86,6 +86,7 @@ assert.match(css, /\.publication-image img\s*\{[\s\S]*border:\s*0;/, "publicatio
 assert.doesNotMatch(css, /\.publication \+ \.publication\s*\{[\s\S]*border-top:/, "publication cards should not have separator lines");
 
 const expectedTitles = [
+  "Event-based sparse-view background-oriented schlieren tomography",
   "Event-based visual vibrometry",
   "EvDiG: Event-guided Direct and Global Components Separation",
   "Complementing Event Streams and RGB Frames for Hand Mesh Reconstruction",
@@ -98,6 +99,7 @@ const expectedTitles = [
 ];
 
 const expectedImages = [
+  "images/evbost.png",
   "images/vibrometry.png",
   "images/evdig.png",
   "images/evrgbhand.png",
@@ -110,14 +112,14 @@ const expectedImages = [
 ];
 
 let lastIndex = -1;
-for (const title of expectedTitles.slice(0, 4)) {
+for (const title of expectedTitles.slice(0, 5)) {
   const index = html.indexOf(title);
   assert.notEqual(index, -1, `missing selected publication title: ${title}`);
   assert.ok(index > lastIndex, `publication order should place "${title}" after the previous title`);
   lastIndex = index;
 }
 
-for (const title of expectedTitles.slice(4)) {
+for (const title of expectedTitles.slice(5)) {
   assert.equal(html.indexOf(title), -1, `homepage should not include non-selected publication: ${title}`);
 }
 
@@ -131,14 +133,16 @@ for (const title of expectedTitles) {
 
 const selectedPublicationItems = [...html.matchAll(/<article class="publication">[\s\S]*?<\/article>/g)];
 const allPublicationItems = [...publicationsHtml.matchAll(/<article class="publication">[\s\S]*?<\/article>/g)];
-assert.equal(selectedPublicationItems.length, 4, "homepage should render exactly 4 selected publication cards");
-assert.equal(allPublicationItems.length, 9, "all-publications page should render exactly 9 publication cards");
+assert.equal(selectedPublicationItems.length, 5, "homepage should render exactly 5 selected publication cards");
+assert.equal(allPublicationItems.length, 10, "all-publications page should render exactly 10 publication cards");
 
 for (const publication of publications) {
   assert.ok(expectedImages.includes(publication.image), `publication data should use an image from images/: ${publication.title}`);
-  assert.ok(publicationsHtml.includes(`href="${publication.links.paper}"`), `missing paper link on all-publications page: ${publication.links.paper}`);
-  if (publication.featured) {
-    assert.ok(html.includes(`href="${publication.links.paper}"`), `missing selected paper link on homepage: ${publication.links.paper}`);
+  if (publication.links.paper) {
+    assert.ok(publicationsHtml.includes(`href="${publication.links.paper}"`), `missing paper link on all-publications page: ${publication.links.paper}`);
+    if (publication.featured) {
+      assert.ok(html.includes(`href="${publication.links.paper}"`), `missing selected paper link on homepage: ${publication.links.paper}`);
+    }
   }
   if (publication.note) {
     assert.ok(publicationsHtml.includes(`<strong>(${publication.note})</strong>`), `publication note should be parenthesized: ${publication.note}`);
@@ -152,7 +156,7 @@ for (const item of [...selectedPublicationItems, ...allPublicationItems]) {
   assert.doesNotMatch(item[0], /src="assets\/publication-placeholder\.jpg"/, "publication cards should use paper-specific images");
   assert.match(item[0], /src="images\/[^"]+\.png"/, "publication cards should reference images from images/");
   assert.doesNotMatch(item[0], /<p class="description">/, "publication descriptions should be omitted");
-  assert.match(item[0], />paper<\/a>/, "publication links should be labeled paper");
+  assert.doesNotMatch(item[0], /<p><\/p>/, "publication cards should not render empty link paragraphs");
   assert.doesNotMatch(item[0], />PDF<\/a>/, "publication links should not be labeled PDF");
 }
 

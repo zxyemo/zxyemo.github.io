@@ -47,6 +47,7 @@ function renderPublication(publication) {
     .map((key) => `<a href="${escapeAttribute(publication.links[key])}">${key === "website" ? "website" : key}</a>`)
     .join("\n            /\n            ");
   const note = publication.note ? ` <strong>(${escapeHtml(publication.note)})</strong>` : "";
+  const linksParagraph = links ? `\n          <p>${links}</p>` : "";
 
   return `      <article class="publication">
         <div class="publication-image">
@@ -55,8 +56,7 @@ function renderPublication(publication) {
         <div class="publication-body">
           <h3>${escapeHtml(publication.title)}</h3>
           <p>${publication.authorsHtml}</p>
-          <p><em>${escapeHtml(publication.venue)}</em>, ${escapeHtml(publication.year)}.${note}</p>
-          <p>${links}</p>
+          <p><em>${escapeHtml(publication.venue)}</em>, ${escapeHtml(publication.year)}.${note}</p>${linksParagraph}
         </div>
       </article>`;
 }

@@ -1,5 +1,15 @@
 [
   {
+    "title": "Event-based sparse-view background-oriented schlieren tomography",
+    "authorsHtml": "<strong>Xinyu Zhou</strong>, Shihao Hu, Peiqi Duan, Chao Xu, and Boxin Shi",
+    "venue": "European Conference on Computer Vision (ECCV)",
+    "year": 2026,
+    "featured": true,
+    "image": "images/evbost.png",
+    "links": {
+    }
+  },
+  {
     "title": "Event-based visual vibrometry",
     "authorsHtml": "<strong>Xinyu Zhou</strong>, Peiqi Duan, Yeliduosi Xiaokaiti, Chao Xu, and Boxin Shi",
     "venue": "IEEE/CVF International Conference on Computer Vision (ICCV)",
